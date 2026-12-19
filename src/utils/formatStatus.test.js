@@ -6,7 +6,7 @@ describe('formatStatus', () =>
     {
   it('повертає українську назву для статусів', () => 
     {
-    expect(formatStatus('Alive')).toBe('Живий');
+    expect(formatStatus('Alive')).toBe('НЕПРАВИЛЬНО');
     expect(formatStatus('Dead')).toBe('Мертвий');
     expect(formatStatus('unknown')).toBe('Невідомо');
   });
